@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traslados Brújula</title>
+<meta name="claude:search" content="Página de demostración de una empresa inventada de traslados. Una van recorre un paisaje de volcanes al amanecer, se eligen paradas en una ruta y se arma una reserva. Colores naranja, coral y verde petróleo.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--p:#0c3a43;--n:#ff6b3d;--c:#ffe9cf}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--c);color:var(--p);font:18px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,b.g{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.88;text-transform:uppercase;margin:0}
+p{margin:0}.w{max-width:1200px;margin:auto;padding:0 max(4vw,18px)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:8px 26px;background:var(--n);color:#1d0d05;font:700 18px Figtree,sans-serif;text-decoration:none;border:0;border-radius:6px;cursor:pointer}.btn:hover{background:#ff855e}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+header{position:absolute;z-index:3;left:0;right:0}header .w{display:flex;align-items:center;gap:28px;padding-block:20px}
+header b.g{font-size:32px;margin-right:auto}header a:not(.btn){color:inherit;text-decoration:none;font-weight:700}
+@media(max-width:640px){header a:not(.btn){display:none}}
+.hero{position:relative;height:100svh;min-height:600px;max-height:1000px;overflow:hidden;background:linear-gradient(#ffd08a,#ff9a62 62%,#f2704a)}
+.hero svg.e{position:absolute;bottom:0;left:0;width:100%;height:100%}
+.hero .t{position:relative;z-index:2;padding-top:clamp(104px,15vh,150px)}
+h1{font-size:clamp(66px,11.5vw,168px)}.hero .btn{background:var(--p);color:#fff}.hero .btn:hover{background:#15515d}.hero p{font-size:21px;font-weight:500;max-width:24em;margin:18px 0 24px}
+.mv{animation:mv 26s linear infinite}.mv.r{animation-duration:9s}@keyframes mv{to{transform:translateX(-1600px)}}
+.rd{animation:rd .7s linear infinite}@keyframes rd{to{stroke-dashoffset:-160}}
+.bo{animation:bo .5s ease-in-out infinite alternate}@keyframes bo{to{transform:translateY(3px)}}
+.ru{animation:ru .8s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes ru{to{transform:rotate(360deg)}}
+.ruta{background:var(--p);color:var(--c);padding:clamp(56px,8vw,110px) 0}h2{font-size:clamp(48px,7vw,96px)}
+.lin{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px}
+.lin::before{content:"";position:absolute;left:12.5%;right:12.5%;top:19px;border-top:6px dashed #ffe9cf66}
+.lin button{position:relative;background:none;border:0;color:inherit;font:700 19px Figtree,sans-serif;padding:0 4px;cursor:pointer;display:grid;justify-items:center;gap:14px;align-content:start}
+.lin button::before{content:"";width:44px;height:44px;border-radius:50%;background:var(--p);border:6px solid var(--c);transition:.3s}.lin button[aria-pressed=true]::before{background:var(--n);transform:scale(1.25)}
+.inf{margin-top:48px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;font-size:21px}.inf b{font-size:64px;color:var(--n)}
+.res{padding:clamp(56px,8vw,110px) 0;background:var(--n)}form{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:14px;margin-top:36px;align-items:end}
+label{font-weight:700}input,select{display:block;width:100%;height:56px;margin-top:6px;padding:0 14px;border:0;border-radius:6px;font:18px Figtree,sans-serif;background:#fff;color:var(--p)}
+form .btn{background:var(--p);color:#fff;height:56px}@media(max-width:760px){form{grid-template-columns:1fr}.lin button{font-size:15px}}
+#ok{margin-top:20px;font-weight:700;min-height:1.5em}footer{padding:26px 0;font-size:16px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="w"><b class="g">Brújula</b><a href="#ruta">Rutas</a><a href="#reserva">Reservar</a></div></header>
+<section class="hero"><svg class="e" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="1130" cy="430" r="120" fill="#fff1c9"/>
+<path fill="#e2674f" d="M640 700Q900 610 1050 380q30-22 62 0 120 210 340 260l148 40v220H640z"/><path fill="#c9503f" d="M1068 372q22-8 44 8 120 210 340 260l148 40v220h-460q60-320-72-528z"/>
+<path fill="#a8443f" d="M-80 790Q190 770 330 640q26-16 54 0 130 110 330 130v130H-80z"/>
+<g class="mv" fill="#6a3440"><path id="lo" d="M0 740q200-70 400-10t400-20 400 20 400 10v160H0z"/><path d="M1600 740q200-70 400-10t400-20 400 20 400 10v160H1600z"/></g>
+<g class="mv r" fill="#0f4650"><path d="M0 790q130-30 260 0t270-10 270 14 260-14 270 10 270 0v110H0zM170 800V690q-34-6-30-44 4-40 42-40t42 40q4 38-30 44v110zM940 800V670q-40-8-36-52t48-46 48 46-36 52v130z"/><path d="M1600 790q130-30 260 0t270-10 270 14 260-14 270 10 270 0v110H1600zM1770 800V690q-34-6-30-44 4-40 42-40t42 40q4 38-30 44v110zM2540 800V670q-40-8-36-52t48-46 48 46-36 52v130z"/></g>
+<path fill="#0a2b33" d="M0 818h1600v82H0z"/><path class="rd" d="M0 866h1600" stroke="#ffe9cf" stroke-width="8" stroke-dasharray="90 70"/>
+<g transform="translate(850 620)"><ellipse cx="215" cy="226" rx="230" ry="12" fill="#0005"/><g class="bo">
+<path fill="#fff7ea" d="M20 196V52q0-32 34-32h258q28 0 46 24l48 66q26 6 26 36v50z"/><path fill="#ff6b3d" d="M20 132h402q10 8 10 20v44H20z"/><path fill="#d94f28" d="M20 172h412v24H20z"/>
+<path fill="#123f49" d="M44 46h72v62H44zM128 46h72v62h-72zM212 46h72v62h-72zM296 46h14q18 0 28 14l36 48h-78z"/><path fill="#ffffff40" d="M60 46h22l-24 62H44V88zM146 46h22l-24 62h-16V92zM230 46h22l-24 62h-16V92z"/>
+<path stroke="#0c3a43" stroke-width="3" d="M290 40v150M206 114v76" opacity=".5"/><path fill="#fff3b0" d="M414 136h18v20h-18z"/><path fill="#0c3a43" d="M416 180h26v16h-26zM8 180h24v16H8zM60 8h200v12H60z"/><path fill="#a8443f" d="M76-16h64V8H76zM150-26h70V8h-70z"/></g>
+<g class="ru"><circle cx="104" cy="196" r="34" fill="#0a1f25"/><circle cx="104" cy="196" r="16" fill="#ffe9cf"/><path d="M104 182v28M90 196h28" stroke="#0a1f25" stroke-width="5"/></g><g class="ru"><circle cx="346" cy="196" r="34" fill="#0a1f25"/><circle cx="346" cy="196" r="16" fill="#ffe9cf"/><path d="M346 182v28M332 196h28" stroke="#0a1f25" stroke-width="5"/></g></g></svg>
+<div class="w t"><h1>Del aeropuerto<br>al lago</h1><p>Vans con asiento reservado y conductor que sí llega a la hora.</p><a class="btn" href="#reserva">Apartar mi asiento</a></div></section>
+<section class="ruta" id="ruta"><div class="w"><h2>Súbete donde quieras</h2><div class="lin" id="lin"></div><div class="inf" aria-live="polite"><b class="g" id="hr"></b><span id="tx"></span></div></div></section>
+<section class="res" id="reserva"><div class="w"><h2>Aparta tu asiento</h2><form><label>Salgo de<select id="de"></select></label><label>Voy a<select id="a"></select></label><label>Pasajeros<input id="n" type="number" min="1" max="12" value="2"></label><button class="btn">Reservar</button></form><p id="ok" role="status"></p></div></section>
+<footer><div class="w">Página de demostración de DL Studio. La empresa, los horarios y las reservas son inventados.</div></footer>
+<script>{const P=[['Aeropuerto','6:00','Sale frente a llegadas.'],['Antigua','7:15','Pasa por tu hotel.'],['Panajachel','10:00','Te deja a pasos del muelle.'],['Xela','12:30','Última parada, en el centro.']],$=i=>document.getElementById(i);
+$('lin').innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');
+const v=i=>{document.querySelectorAll('#lin button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j));$('hr').textContent=P[i][1];$('tx').textContent=P[i][2]};
+$('lin').onclick=e=>{const b=e.target.closest('button');if(b)v(b.dataset.i)};v(1);
+$('de').innerHTML=$('a').innerHTML=P.map(p=>`<option>${p[0]}</option>`).join('');$('a').selectedIndex=2;
+document.forms[0].onsubmit=e=>{e.preventDefault();$('ok').textContent=$('de').value==$('a').value?'Elige un destino distinto a la salida.':`Demostración: ${$('n').value} asiento(s) de ${$('de').value} a ${$('a').value}.`}}</script>
+</body></html>
